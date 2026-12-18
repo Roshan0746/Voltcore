@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VoltCore</string>
+    <string name="widget_desc">Frosted live wattage, battery %, ETA, and temp with quick refresh.</string>
+</resources>
